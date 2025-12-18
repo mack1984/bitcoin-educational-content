@@ -19,10 +19,10 @@ Bienvenido a este curso sobre JavaScript y NodeJS.
 JavaScript es el lenguaje de programación más popular del mundo: es el lenguaje de secuencias de comandos de los navegadores modernos, por lo que es básicamente imposible crear una aplicación web moderna sin escribir *algo* de JavaScript; y con el tiempo de ejecución NodeJS también se puede utilizar fuera de los navegadores, para crear secuencias de comandos y aplicaciones que se ejecutan directamente en el ordenador.
 
 
-Este curso está diseñado para personas que son completamente nuevas en la programación, o que han utilizado otros lenguajes antes, pero quieren entender cómo funciona JavaScript, especialmente en el contexto de NodeJS.
+Este curso está pensado para personas que son completamente nuevas en programación, o que han trabajado con otros lenguajes, pero quieren comprender cómo funciona JavaScript, especialmente en el entorno de NodeJS.
 
 
-Al final del curso, deberás ser capaz de escribir tus propios programas en JavaScript, utilizar la biblioteca estándar NodeJS e instalar y utilizar paquetes de terceros para crear herramientas útiles.
+Al final del curso, serás capaz de escribir tus propios programas en JavaScript, usar la biblioteca estándar NodeJS e instalar y utilizar paquetes de terceros para crear herramientas prácticas.
 
 
 +++
