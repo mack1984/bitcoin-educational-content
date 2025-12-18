@@ -16,8 +16,7 @@ objectives:
 Bienvenido a este curso sobre JavaScript y NodeJS.
 
 
-JavaScript es el lenguaje de programación más popular del mundo: es el lenguaje de secuencias de comandos de los navegadores modernos, por lo que es básicamente imposible crear una aplicación web moderna sin escribir *algo* de JavaScript; y con el tiempo de ejecución NodeJS también se puede utilizar fuera de los navegadores, para crear secuencias de comandos y aplicaciones que se ejecutan directamente en el ordenador.
-
+JavaScript es el lenguaje de programación más popular del mundo: es el lenguaje de scripting de los navegadores modernos, por lo que prácticamente es imposible desarrollar una aplicación web actual sin escribir "algo" de JavaScript. Además, con el entorno de ejecución NodeJS, también se puede usar fuera del navegador para crear scripts y aplicaciones que se ejecutan directamente en tu computadora.
 
 Este curso está diseñado para personas que son completamente nuevas en la programación, o que han utilizado otros lenguajes antes, pero quieren entender cómo funciona JavaScript, especialmente en el contexto de NodeJS.
 
